@@ -5,7 +5,7 @@ added_date = 2026-10-21T08:00:00Z
 draft = false
 toc = false
 tags = ['Lyric Video', 'Divide']
-songs = ['Castle on the Hill']
+songs = ['Castle On The Hill']
 videos = ['https://youtu.be/7Qp5vcuMIlk']
 [[youtube_videos]]
 video = '7Qp5vcuMIlk'

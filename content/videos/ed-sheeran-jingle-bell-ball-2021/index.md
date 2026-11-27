@@ -5,7 +5,7 @@ added_date = 2026-07-28T08:00:00Z
 draft = false
 toc = false
 tags = ['Live Performance', 'Concert', 'Anne-Marie']
-songs = ['Bloodstream', 'Shivers', 'Castle on the Hill', '2002', 'Perfect', 'Merry Christmas', 'Bad Habits']
+songs = ['Bloodstream', 'Shivers', 'Castle On The Hill', '2002', 'Perfect', 'Merry Christmas', 'Bad Habits']
 videos = ['https://youtu.be/POyM7UG_LWo', 'https://youtu.be/l1EcuzhSOfc', 'https://youtu.be/24kwFKftG5k']
 aliases = [
   '/videos/ed-sheeran-castle-jingle-bell-2021/',

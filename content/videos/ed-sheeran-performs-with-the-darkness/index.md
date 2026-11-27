@@ -5,7 +5,7 @@ added_date = 2024-11-09T08:00:00Z
 draft = false
 toc = false
 tags = ['The Darkness', 'Justin Hawkins', 'Live Performance', 'Concert']
-songs = ['Love Is Only a Feeling']
+songs = ['Love Is Only A Feeling']
 videos = ['https://youtu.be/CzhJ4y1iFgg','https://youtu.be/ndSncq0qzi0']
 [[youtube_videos]]
 video = 'CzhJ4y1iFgg'

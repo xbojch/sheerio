@@ -5,7 +5,7 @@ added_date = 2026-06-08T08:00:00Z
 draft = false
 toc = false
 tags = ['Live Performance']
-songs = ['Fairytale of New York']
+songs = ['Fairytale Of New York']
 videos = ['https://youtu.be/blpvhKAbul8']
 [[youtube_videos]]
 video = 'blpvhKAbul8'

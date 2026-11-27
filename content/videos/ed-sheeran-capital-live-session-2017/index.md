@@ -8,7 +8,7 @@ aliases = [
   '/videos/ed-sheeran-stormzy-shape-of-you-capital/',
 ]
 tags = ['Stormzy', 'Live Performance', 'Capital FM', 'Cover', 'Stage Guest']
-songs = ['Shape of You', 'Starving']
+songs = ['Shape Of You', 'Starving']
 videos = ['https://youtu.be/mKGsRjbqhHo', 'https://youtu.be/_2EX_4lSAyE']
 [[youtube_videos]]
 video = 'mKGsRjbqhHo'

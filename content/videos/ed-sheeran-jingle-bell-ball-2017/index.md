@@ -5,7 +5,7 @@ added_date = 2026-08-15T08:00:00Z
 draft = false
 toc = false
 tags = ['Jingle Bell Ball', 'Live Performance']
-songs = ['Galway Girl', 'Shape of You']
+songs = ['Galway Girl', 'Shape Of You']
 videos = ['https://youtu.be/1ZGbRT4J8eM', 'https://youtu.be/sYR-ZlB13W4']
 aliases = [
   '/videos/ed-sheeran-galway-girl-jingle-bell-ball-2017/',

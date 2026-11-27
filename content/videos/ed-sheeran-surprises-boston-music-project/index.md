@@ -5,7 +5,7 @@ added_date = 2026-04-15T08:00:00Z
 draft = false
 toc = false
 tags = ['Fan Surprise']
-songs = ['The Hills of Aberfeldy', 'Eyes Closed']
+songs = ['The Hills Of Aberfeldy', 'Eyes Closed']
 videos = ['https://youtu.be/enn0KQ7Q8f8']
 [[youtube_videos]]
 video = 'enn0KQ7Q8f8'

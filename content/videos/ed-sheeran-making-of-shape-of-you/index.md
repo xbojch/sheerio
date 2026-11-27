@@ -5,7 +5,7 @@ added_date = 2026-04-19T08:00:00Z
 draft = false
 toc = false
 tags = ['nytimes', 'Interview', 'Making of', 'Behind The Scenes']
-songs = ['Shape of You']
+songs = ['Shape Of You']
 videos = ['https://youtu.be/ZpMNJbt3QDE']
 [[youtube_videos]]
 video = 'ZpMNJbt3QDE'

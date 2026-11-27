@@ -5,7 +5,7 @@ added_date = 2026-11-10T08:00:00Z
 draft = false
 toc = false
 tags = ['Live Performance', 'Frédéric Yonnet', 'New York']
-songs = ["Ain't No Sunshine", 'Superstition', 'Be My Husband', 'Shape of You']
+songs = ["Ain't No Sunshine", 'Superstition', 'Be My Husband', 'Shape Of You']
 videos = ['https://youtu.be/c4ZQQC86Urs','https://youtu.be/cAPva6y2ftc']
 [[youtube_videos]]
 video = 'c4ZQQC86Urs'

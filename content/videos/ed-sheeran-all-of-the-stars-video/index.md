@@ -5,7 +5,7 @@ added_date = 2026-10-21T08:00:00Z
 draft = false
 toc = false
 tags = ['Music Video', 'The Fault in Our Stars', 'Soundtrack']
-songs = ['All of the Stars']
+songs = ['All Of The Stars']
 videos = ['https://youtu.be/nkqVm5aiC28']
 [[youtube_videos]]
 video = 'nkqVm5aiC28'

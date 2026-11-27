@@ -1,3 +1,3 @@
 +++
-title = 'Viva la Vida'
+title = 'Viva La Vida'
 +++

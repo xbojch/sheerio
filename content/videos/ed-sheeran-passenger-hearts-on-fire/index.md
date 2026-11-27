@@ -5,7 +5,7 @@ added_date = 2026-10-11T08:00:00Z
 draft = false
 toc = false
 tags = ['Passenger', 'Music Video', 'Live Performance']
-songs = ["Heart's on Fire"]
+songs = ["Heart's On Fire"]
 videos = ['https://youtu.be/EreZNkWzBAw', 'https://youtu.be/ABEm8sAGyFs']
 [[youtube_videos]]
 video = 'EreZNkWzBAw'

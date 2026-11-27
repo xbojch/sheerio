@@ -5,7 +5,7 @@ added_date = 2026-10-06T08:00:00Z
 draft = false
 toc = false
 tags = ['Cover', 'Elvis Duran', 'Beyoncé']
-songs = ['Drunk in Love']
+songs = ['Drunk In Love']
 videos = ['https://youtu.be/SDeG82KIbes']
 [[youtube_videos]]
 video = 'SDeG82KIbes'

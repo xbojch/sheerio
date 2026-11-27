@@ -5,7 +5,7 @@ added_date = 2026-06-07T08:00:00Z
 draft = false
 toc = false
 tags = ['Live Performance', 'Heart Live', 'Full Concert']
-songs = ["Don't", 'The A Team', 'Bloodstream', 'Happier', 'Perfect', 'Photograph', 'Thinking Out Loud', 'Shape of You']
+songs = ["Don't", 'The A Team', 'Bloodstream', 'Happier', 'Perfect', 'Photograph', 'Thinking Out Loud', 'Shape Of You']
 videos = ['https://youtu.be/05272IrStv4', 'https://youtu.be/Mchu3f08d4w']
 aliases = [
   '/videos/ed-sheeran-happier-heart-live/',

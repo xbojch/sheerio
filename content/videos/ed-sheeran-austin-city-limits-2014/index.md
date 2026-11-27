@@ -5,7 +5,7 @@ added_date = 2026-10-06T08:00:00Z
 draft = false
 toc = false
 tags = ['Live Performance', 'Austin City Limits', 'TV Appearance']
-songs = ["Don't", 'All of the Stars', 'Thinking Out Loud', 'Sing', "You Need Me, I Don't Need You"]
+songs = ["Don't", 'All Of The Stars', 'Thinking Out Loud', 'Sing', "You Need Me, I Don't Need You"]
 videos = ['https://youtu.be/Ox-VcUX8wYI', 'https://youtu.be/igmwYG-of8o', 'https://youtu.be/fsyYsp2nhn0', 'https://youtu.be/UoOyTWomT5c', 'https://youtu.be/mL1d8bfIbRo']
 [[youtube_videos]]
 video = 'Ox-VcUX8wYI'

@@ -5,7 +5,7 @@ added_date = 2026-10-08T08:00:00Z
 draft = false
 toc = false
 tags = ['Anne-Marie', 'Beoga', 'Live Lounge', 'BBC Radio 1', 'Cover', 'Christmas']
-songs = ['Fairytale of New York']
+songs = ['Fairytale Of New York']
 videos = ['https://youtu.be/ZOBvRs4btvE']
 [[youtube_videos]]
 video = 'ZOBvRs4btvE'

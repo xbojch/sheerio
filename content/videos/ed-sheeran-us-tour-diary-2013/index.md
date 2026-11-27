@@ -5,7 +5,7 @@ added_date = 2026-10-21T08:00:00Z
 draft = false
 toc = false
 tags = ['Tour Diary', 'Behind The Scenes', 'Foy Vance', 'Rizzle Kicks', 'Elton John']
-songs = ['Man of Constant Sorrow']
+songs = ['Man Of Constant Sorrow']
 videos = ['https://youtu.be/MTknAPDBQiY', 'https://youtu.be/NVKAXZRdBNk', 'https://youtu.be/VrrP5owCNBw', 'https://youtu.be/YIJJ69zzCys', 'https://youtu.be/hiaOEWuijJo', 'https://youtu.be/2FAKT8WvEak']
 [[youtube_videos]]
 video = 'MTknAPDBQiY'

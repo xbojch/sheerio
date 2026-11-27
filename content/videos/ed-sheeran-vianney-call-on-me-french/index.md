@@ -5,7 +5,7 @@ added_date = 2026-11-05T08:00:00Z
 draft = false
 toc = false
 tags = ['Vianney', 'France', 'Funny']
-songs = ['Call on Me']
+songs = ['Call On Me']
 videos = ['https://youtu.be/2WLjiJDoHeo']
 [[youtube_videos]]
 video = '2WLjiJDoHeo'

@@ -5,7 +5,7 @@ added_date = 2026-10-20T08:00:00Z
 draft = false
 toc = false
 tags = ['Live Performance', 'Cover', 'Beyoncé', '4Music']
-songs = ['Drunk in Love']
+songs = ['Drunk In Love']
 videos = ['https://youtu.be/2h3sBdVwUwo']
 [[youtube_videos]]
 video = '2h3sBdVwUwo'

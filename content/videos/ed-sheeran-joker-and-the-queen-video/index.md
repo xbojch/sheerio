@@ -5,7 +5,7 @@ added_date = 2026-10-20T08:00:00Z
 draft = false
 toc = false
 tags = ['Music Video', 'Taylor Swift', 'Equals']
-songs = ['The Joker and the Queen']
+songs = ['The Joker And The Queen']
 videos = ['https://youtu.be/2qzcHLyv3N0']
 [[youtube_videos]]
 video = '2qzcHLyv3N0'

@@ -5,7 +5,7 @@ added_date = 2026-10-14T08:00:00Z
 draft = false
 toc = false
 tags = ['Live Performance', 'Fan POV', 'Early Years', 'Nizlopi']
-songs = ['Two Blokes and a Double Bass', "You Need Me, I Don't Need You"]
+songs = ['Two Blokes And A Double Bass', "You Need Me, I Don't Need You"]
 videos = ['https://youtu.be/rW9l1MiGB0Y']
 [[youtube_videos]]
 video = 'rW9l1MiGB0Y'

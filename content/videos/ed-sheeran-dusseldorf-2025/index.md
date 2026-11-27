@@ -5,7 +5,7 @@ added_date = 2026-10-20T08:00:00Z
 draft = false
 toc = false
 tags = ['Live Performance', 'Concert', 'Fan POV', 'Germany', 'Myles Smith', 'Stage Guest']
-songs = ['Tides', 'Castle on the Hill', 'BLOW', 'The A Team', 'Sapphire', 'Stargazing', '2step', 'Celestial', 'Galway Girl', "You Need Me, I Don't Need You", 'Azizam', 'Shape of You', 'Bad Habits']
+songs = ['Tides', 'Castle On The Hill', 'BLOW', 'The A Team', 'Sapphire', 'Stargazing', '2step', 'Celestial', 'Galway Girl', "You Need Me, I Don't Need You", 'Azizam', 'Shape Of You', 'Bad Habits']
 videos = ['https://youtu.be/8_fUaIxi580']
 [[youtube_videos]]
 video = '8_fUaIxi580'

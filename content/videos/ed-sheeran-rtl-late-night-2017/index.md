@@ -8,7 +8,7 @@ aliases = [
   '/videos/ed-sheeran-rtl-late-night-shape/',
 ]
 tags = ['Live Performance', 'RTL Late Night', 'TV Appearance', 'Netherlands']
-songs = ['Shape of You']
+songs = ['Shape Of You']
 videos = ['https://youtu.be/3mSsQQkMpUw', 'https://youtu.be/wQKZfvet2mc']
 [[youtube_videos]]
 video = '3mSsQQkMpUw'

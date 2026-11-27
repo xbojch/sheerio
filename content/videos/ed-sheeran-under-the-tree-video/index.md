@@ -5,7 +5,7 @@ added_date = 2026-10-20T08:00:00Z
 draft = false
 toc = false
 tags = ['Music Video', 'Christmas', 'Richard Curtis', 'Netflix']
-songs = ['Under the Tree']
+songs = ['Under The Tree']
 videos = ['https://youtu.be/nBCkXe3ZfoI']
 [[youtube_videos]]
 video = 'nBCkXe3ZfoI'

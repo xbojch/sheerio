@@ -5,7 +5,7 @@ added_date = 2026-10-03T08:00:00Z
 draft = false
 toc = false
 tags = ['Lyric Video', 'Equals']
-songs = ['Love in Slow Motion']
+songs = ['Love In Slow Motion']
 videos = ['https://youtu.be/wQpU_v2cH_w']
 [[youtube_videos]]
 video = 'wQpU_v2cH_w'

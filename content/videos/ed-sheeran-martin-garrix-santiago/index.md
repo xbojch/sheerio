@@ -5,7 +5,7 @@ added_date = 2026-06-05T08:00:00Z
 draft = false
 toc = false
 tags = ['Martin Garrix', 'Live Performance']
-songs = ['Repeat It', 'Shape of You', 'Photograph', 'Bloodstream', 'Galway Girl', 'Shivers', 'Sapphire', 'Perfect', 'Bad Habits', 'Castle on the Hill', 'Beautiful People', 'Celestial']
+songs = ['Repeat It', 'Shape Of You', 'Photograph', 'Bloodstream', 'Galway Girl', 'Shivers', 'Sapphire', 'Perfect', 'Bad Habits', 'Castle On The Hill', 'Beautiful People', 'Celestial']
 videos = ['https://youtu.be/p-nL0FjuCPs']
 [[youtube_videos]]
 video = 'p-nL0FjuCPs'

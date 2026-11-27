@@ -5,7 +5,7 @@ added_date = 2026-10-14T08:00:00Z
 draft = false
 toc = false
 tags = ['Live Performance', 'Cover', 'BBC Radio 1Xtra', 'Trevor Nelson', 'O.T. Genasis']
-songs = ["I'm in Love with the Coco"]
+songs = ["I'm In Love With The Coco"]
 videos = ['https://youtu.be/6e5hO2KG1i0']
 [[youtube_videos]]
 video = '6e5hO2KG1i0'

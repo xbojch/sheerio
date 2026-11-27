@@ -5,7 +5,7 @@ added_date = 2026-06-10T08:00:00Z
 draft = false
 toc = false
 tags = ['Diljit Dosanjh', 'Live Performance']
-songs = ['Shape of You', 'Naina']
+songs = ['Shape Of You', 'Naina']
 videos = ['https://youtu.be/k0Ka-deab1s']
 [[youtube_videos]]
 video = 'k0Ka-deab1s'

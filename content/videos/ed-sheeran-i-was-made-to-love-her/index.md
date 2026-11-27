@@ -5,7 +5,7 @@ added_date = 2026-05-31T08:00:00Z
 draft = false
 toc = false
 tags = ['Stevie Wonder', 'Live Performance']
-songs = ['I Was Made to Love Her']
+songs = ['I Was Made To Love Her']
 videos = ['https://youtu.be/Q93R3du4Eb8']
 [[youtube_videos]]
 video = 'Q93R3du4Eb8'

@@ -5,7 +5,7 @@ added_date = 2026-10-20T08:00:00Z
 draft = false
 toc = false
 tags = ['Live Performance', 'Cover', 'Hozier', 'BBC Radio 1', 'Live Lounge']
-songs = ['Take Me to Church']
+songs = ['Take Me To Church']
 videos = ['https://youtu.be/oOPKDYuUzyw']
 [[youtube_videos]]
 video = 'oOPKDYuUzyw'

@@ -5,7 +5,7 @@ added_date = 2026-11-02T08:00:00Z
 draft = false
 toc = false
 tags = ['Live Performance', 'BBC Radio 1', 'Big Weekend']
-songs = ['Castle on the Hill']
+songs = ['Castle On The Hill']
 videos = ['https://youtu.be/wEg0gbr0j2s']
 [[youtube_videos]]
 video = 'wEg0gbr0j2s'

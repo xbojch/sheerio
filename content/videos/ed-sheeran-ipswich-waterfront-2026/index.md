@@ -5,7 +5,7 @@ added_date = 2026-10-10T08:00:00Z
 draft = false
 toc = false
 tags = ['Live Performance', 'Fan POV', 'Ipswich', 'Street Performing', 'Stage Guest']
-songs = ['Thinking Out Loud', 'Shivers', 'Photograph', 'Perfect', 'Shape of You', 'The A Team']
+songs = ['Thinking Out Loud', 'Shivers', 'Photograph', 'Perfect', 'Shape Of You', 'The A Team']
 videos = ['https://youtu.be/7CjeGpGZuVI']
 [[youtube_videos]]
 video = '7CjeGpGZuVI'

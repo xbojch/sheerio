@@ -5,7 +5,7 @@ added_date = 2026-08-31T08:00:00Z
 draft = false
 toc = false
 tags = ['Eminem', '50 Cent', 'Music Video']
-songs = ['Remember the Name']
+songs = ['Remember The Name']
 videos = ['https://youtu.be/ZX3B953Rc0I']
 [[youtube_videos]]
 video = 'ZX3B953Rc0I'

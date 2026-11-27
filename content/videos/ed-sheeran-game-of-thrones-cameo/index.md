@@ -5,7 +5,7 @@ added_date = 2026-10-01T08:00:00Z
 draft = false
 toc = false
 tags = ['TV Appearance', 'Game of Thrones', 'Maisie Williams']
-songs = ['Hands of Gold']
+songs = ['Hands Of Gold']
 videos = ['https://youtu.be/ZCxYgEennHU']
 [[youtube_videos]]
 video = 'ZCxYgEennHU'

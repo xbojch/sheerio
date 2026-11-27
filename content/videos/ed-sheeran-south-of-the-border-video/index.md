@@ -5,7 +5,7 @@ added_date = 2026-10-20T08:00:00Z
 draft = false
 toc = false
 tags = ['Music Video', 'Camila Cabello', 'Cardi B', 'No.6 Collaborations Project']
-songs = ['South of the Border']
+songs = ['South Of The Border']
 videos = ['https://youtu.be/UPOT2tgY9QQ']
 [[youtube_videos]]
 video = 'UPOT2tgY9QQ'

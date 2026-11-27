@@ -8,7 +8,7 @@ aliases = [
   '/videos/ed-sheeran-magic-radio-full-show/',
 ]
 tags = ['Live Performance', 'Magic Radio', 'Absolute Radio', 'Full Concert']
-songs = ['Castle on the Hill', "Don't", 'The A Team', 'Drunk', "Hearts Don't Break Around Here", 'Bloodstream', 'Happier', 'Perfect', 'Photograph', 'Shape of You']
+songs = ['Castle On The Hill', "Don't", 'The A Team', 'Drunk', "Hearts Don't Break Around Here", 'Bloodstream', 'Happier', 'Perfect', 'Photograph', 'Shape Of You']
 videos = ['https://youtu.be/223eI1x6PsQ', 'https://youtu.be/gZkN4tveOG8']
 [[youtube_videos]]
 video = '223eI1x6PsQ'

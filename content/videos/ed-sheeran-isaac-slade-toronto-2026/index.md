@@ -5,7 +5,7 @@ added_date = 2026-11-04T08:00:00Z
 draft = false
 toc = false
 tags = ['Isaac Slade', 'Live Performance', 'Stage Guest', 'Fan POV', 'Loop Tour', 'Canada']
-songs = ['How to Save a Life']
+songs = ['How To Save A Life']
 videos = ['https://youtu.be/HDb3Kuwd5Cs']
 [[youtube_videos]]
 video = 'HDb3Kuwd5Cs'

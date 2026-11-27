@@ -5,7 +5,7 @@ added_date = 2026-06-07T08:00:00Z
 draft = false
 toc = false
 tags = ['Live Performance', 'Billboard Music Awards']
-songs = ['Castle on the Hill']
+songs = ['Castle On The Hill']
 videos = ['https://youtu.be/P2Q5VZlVOro']
 [[youtube_videos]]
 video = 'P2Q5VZlVOro'

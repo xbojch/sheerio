@@ -5,7 +5,7 @@ added_date = 2026-10-21T08:00:00Z
 draft = false
 toc = false
 tags = ['Lyric Video', 'Divide', 'Animation']
-songs = ['Shape of You']
+songs = ['Shape Of You']
 videos = ['https://youtu.be/_dK2tDK9grQ']
 [[youtube_videos]]
 video = '_dK2tDK9grQ'

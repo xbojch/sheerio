@@ -5,7 +5,7 @@ added_date = 2025-01-29T08:00:00Z
 draft = false
 toc = false
 tags = ['Chris Martin', 'Live Performance', 'Concert']
-songs = ['Viva la Vida']
+songs = ['Viva La Vida']
 videos = ['https://youtu.be/Ba8R9PHItCY']
 [[youtube_videos]]
 video = 'Ba8R9PHItCY'

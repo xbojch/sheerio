@@ -5,7 +5,7 @@ added_date = 2026-10-24T08:00:00Z
 draft = false
 toc = false
 tags = ['Live Performance', 'Full Concert', 'Fan POV', 'Mathematics Tour', 'Australia', 'Sydney']
-songs = ['Tides', 'BLOW', "I'm a Mess", 'Shivers', 'The A Team', 'Castle on the Hill', "Don't", 'I See Fire', 'Visiting Hours', 'Beautiful People', "I Don't Care", 'Overpass Graffiti', 'Galway Girl', 'Celestial', 'Thinking Out Loud', 'Love Yourself', 'Sing', 'Photograph', 'Perfect', 'Bloodstream', 'Afterglow', 'Shape of You', 'Bad Habits', "You Need Me, I Don't Need You"]
+songs = ['Tides', 'BLOW', "I'm A Mess", 'Shivers', 'The A Team', 'Castle On The Hill', "Don't", 'I See Fire', 'Visiting Hours', 'Beautiful People', "I Don't Care", 'Overpass Graffiti', 'Galway Girl', 'Celestial', 'Thinking Out Loud', 'Love Yourself', 'Sing', 'Photograph', 'Perfect', 'Bloodstream', 'Afterglow', 'Shape Of You', 'Bad Habits', "You Need Me, I Don't Need You"]
 videos = ['https://youtu.be/El-GfzLPdVg']
 [[youtube_videos]]
 video = 'El-GfzLPdVg'

@@ -5,7 +5,7 @@ added_date = 2026-04-19T08:00:00Z
 draft = false
 toc = false
 tags = ['Stormzy', 'BRIT Awards', 'Live Performance', 'TV Appearance']
-songs = ['Castle on the Hill', 'Shape of You']
+songs = ['Castle On The Hill', 'Shape Of You']
 videos = ['https://youtu.be/v4GIfNf7AYk']
 [[youtube_videos]]
 video = 'v4GIfNf7AYk'

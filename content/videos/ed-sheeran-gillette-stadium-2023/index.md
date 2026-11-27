@@ -9,7 +9,7 @@ aliases = [
   '/videos/john-mayer-opens-for-ed-sheeran-at-the-gillete-stadium/',
 ]
 tags = ['John Mayer', 'Live Performance', 'Concert', 'Stage Guest', 'Fan POV', 'Full Concert', 'Mathematics Tour']
-songs = ['Tides', 'BLOW', "I'm a Mess", 'Shivers', 'The A Team', 'Castle on the Hill', "Don't", 'No Diggity', 'Eyes Closed', 'Give Me Love', 'Boat', 'River', 'Peru', 'South of the Border', "I Don't Care", 'Beautiful People', 'End of Youth', 'Overpass Graffiti', 'Galway Girl', 'Thinking Out Loud', 'Love Yourself', 'Sing', 'Photograph', 'Perfect', 'Bloodstream', 'Afterglow', "You Need Me, I Don't Need You", 'Shape of You', 'Bad Habits']
+songs = ['Tides', 'BLOW', "I'm A Mess", 'Shivers', 'The A Team', 'Castle On The Hill', "Don't", 'No Diggity', 'Eyes Closed', 'Give Me Love', 'Boat', 'River', 'Peru', 'South Of The Border', "I Don't Care", 'Beautiful People', 'End Of Youth', 'Overpass Graffiti', 'Galway Girl', 'Thinking Out Loud', 'Love Yourself', 'Sing', 'Photograph', 'Perfect', 'Bloodstream', 'Afterglow', "You Need Me, I Don't Need You", 'Shape Of You', 'Bad Habits']
 videos = ['https://youtu.be/5tRIP4T-Zbg', 'https://youtu.be/fR6ynTCtKd0', 'https://youtu.be/gLbTBRiFREA']
 [[youtube_videos]]
 video = '5tRIP4T-Zbg'

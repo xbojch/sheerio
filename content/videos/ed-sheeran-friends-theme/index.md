@@ -5,7 +5,7 @@ added_date = 2026-09-28T08:00:00Z
 draft = false
 toc = false
 tags = ['Friends', 'Heart Radio', 'Interview']
-songs = ["I'll Be There for You", 'Smelly Cat']
+songs = ["I'll Be There For You", 'Smelly Cat']
 videos = ['https://youtu.be/5tW5ynsA2lI']
 [[youtube_videos]]
 video = '5tW5ynsA2lI'

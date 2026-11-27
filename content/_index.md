@@ -19,7 +19,7 @@ There's so much out there, so we need your help! If you know of a great video th
 
 You can also follow [@sheerio_online](https://x.com/sheerio_online) on X to be notified whenever a new video is added.
 
-## What is a Sheerio?
+## Who is a Sheerio?
 
 A **Sheerio** is a devoted fan of Ed Sheeran. The name was coined by Ed himself as a way to describe the community of people who love his music — a blend of "Sheeran" and the "-io" suffix that gives it a warm, personal feel.
 

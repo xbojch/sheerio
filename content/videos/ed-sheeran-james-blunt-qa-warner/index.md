@@ -4,6 +4,9 @@ date = 2017-03-09T08:00:00Z
 added_date = 2026-10-08T08:00:00Z
 draft = false
 toc = false
+aliases = [
+  '/videos/ed-sheeran-james-blunt-true-or-false/',
+]
 tags = ['Interview', 'James Blunt', 'Warner Music', 'Gameshow']
 videos = ['https://youtu.be/1hSFUtM-OM8', 'https://youtu.be/tuYpxkC0TC0']
 [[youtube_videos]]

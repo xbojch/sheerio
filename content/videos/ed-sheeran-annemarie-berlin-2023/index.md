@@ -6,8 +6,10 @@ draft = false
 toc = false
 tags = ['Fan On Stage', 'Live Performance', 'Fan POV', 'Berlin', 'Subtract']
 songs = ['The Parting Glass', 'Afterglow']
-videos = ['https://youtu.be/MS0GOhaZsNY']
+videos = ['https://youtu.be/MS0GOhaZsNY', 'https://youtu.be/9PY4k1PmhJg']
 [[youtube_videos]]
 video = 'MS0GOhaZsNY'
+[[youtube_videos]]
+video = '9PY4k1PmhJg'
 +++
-At an intimate show at the Admiralspalast in Berlin, Ed sings The Parting Glass and Afterglow unplugged and invites Annemarie, a fan he heard harmonising with him, to sing along.
+At an intimate show at the Admiralspalast in Berlin, Ed sings The Parting Glass and Afterglow unplugged and invites Annemarie, a fan he heard harmonising with him, to sing along. A second video shows the same moment.
